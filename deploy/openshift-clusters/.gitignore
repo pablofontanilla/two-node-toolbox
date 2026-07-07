@@ -9,3 +9,4 @@ kubeadmin-password
 vars/*.local
 vars/*-local.yml
 vars/*.yml.local
+vars/assisted.yml
